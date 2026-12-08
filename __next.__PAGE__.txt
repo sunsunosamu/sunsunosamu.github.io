@@ -1,5 +1,0 @@
-1:"$Sreact.fragment"
-2:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
-3:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"locale-redirect","children":[["$","p",null,{"children":"正在进入一座安静的房间…"}],["$","p",null,{"children":[["$","a",null,{"href":"/zh/","children":"中文"}]," · ",["$","a",null,{"href":"/en/","children":"English"}]]}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n  (function () {\n    var saved = document.cookie.match(/(?:^|; )quiet-room-locale=(zh|en)(?:;|$)/);\n    var locale = saved ? saved[1] : navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';\n    window.location.replace('/' + locale + '/');\n  })();\n"}}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"W8sM6ax19Y967OAV3wOaF"}
-4:null
